@@ -21,9 +21,9 @@ export default function Home() {
     <main>
       <div className="grain" aria-hidden="true" />
       <header className="site-header">
-        <a className="wordmark" href="#top" aria-label="Verishelf home">
+        <a className="wordmark" href="#top" aria-label="Conglomerate Bank home">
           <span className="mark"><i /><i /><i /></span>
-          <span>VERISHELF</span>
+          <span>CONGLOMERATE BANK</span>
         </a>
         <nav className={menuOpen ? 'nav-links nav-open' : 'nav-links'} aria-label="Primary navigation">
           <a href="#approach" onClick={() => setMenuOpen(false)}>Our approach</a>
@@ -55,10 +55,10 @@ export default function Home() {
       </section>
 
       <section className="statement" id="approach">
-        <div className="section-kicker">01 / The Verishelf difference</div>
+        <div className="section-kicker">01 / The Conglomerate difference</div>
         <div className="statement-content">
           <h2>Wealth is personal.<br /><em>So is our advice.</em></h2>
-          <div className="statement-copy"><p>Our clients come to us with lives that refuse to fit into a template. Founders, stewards, patrons and families with a sense of what comes next.</p><p>We bring the clarity, access and perspective to help them move forward with intention. Quietly. Precisely. Together.</p><a className="text-link" href="#perspective">Why clients choose Verishelf <Arrow /></a></div>
+          <div className="statement-copy"><p>Our clients come to us with lives that refuse to fit into a template. Founders, stewards, patrons and families with a sense of what comes next.</p><p>We bring the clarity, access and perspective to help them move forward with intention. Quietly. Precisely. Together.</p><a className="text-link" href="#perspective">Why clients choose Conglomerate Bank <Arrow /></a></div>
         </div>
       </section>
 
@@ -71,15 +71,15 @@ export default function Home() {
       </section>
 
       <section className="perspective" id="perspective">
-        <div className="perspective-visual"><div className="visual-ring ring-a" /><div className="visual-ring ring-b" /><div className="visual-orbit"><span>VERISHELF / 1987—2024</span></div><div className="visual-caption">The long view is<br /><em>always in season.</em></div></div>
+        <div className="perspective-visual"><div className="visual-ring ring-a" /><div className="visual-ring ring-b" /><div className="visual-orbit"><span>CONGLOMERATE BANK / 1987—2024</span></div><div className="visual-caption">The long view is<br /><em>always in season.</em></div></div>
         <div className="perspective-copy"><div className="section-kicker">03 / Our perspective</div><h2>Good advice<br /><em>stays with you.</em></h2><p>Markets move. Priorities evolve. The decisions that matter most are rarely made in a single moment.</p><p>That is why our relationships are built to last — grounded in trust, sharpened by insight and measured in decades, not quarters.</p><a className="button button-outline" href="#contact">Meet your future team <Arrow dark /></a></div>
       </section>
 
-      <section className="contact" id="contact"><div className="contact-inner"><div><div className="section-kicker">04 / Begin a conversation</div><h2>Let&apos;s make a<br /><em>considered start.</em></h2></div><div className="contact-action"><p>Tell us a little about what matters to you. We&apos;ll be in touch within two business days.</p><a className="button button-gold" href="mailto:hello@verishelf.com">Get in touch <Arrow dark /></a><span className="contact-note">Private and confidential, always.</span></div></div></section>
+      <section className="contact" id="contact"><div className="contact-inner"><div><div className="section-kicker">04 / Begin a conversation</div><h2>Let&apos;s make a<br /><em>considered start.</em></h2></div><div className="contact-action"><p>Tell us a little about what matters to you. We&apos;ll be in touch within two business days.</p><a className="button button-gold" href="mailto:hello@conglomeratebank.com">Get in touch <Arrow dark /></a><span className="contact-note">Private and confidential, always.</span></div></div></section>
 
-      <footer className="site-footer"><a className="wordmark" href="#top"><span className="mark"><i /><i /><i /></span><span>VERISHELF</span></a><span className="footer-tag">A private bank for the long view.</span><div className="footer-meta"><span>© 2024 Verishelf Bank N.A.</span><a href="#top">Legal</a><a href="#top">Privacy</a><a href="#top">Accessibility</a></div></footer>
+      <footer className="site-footer"><a className="wordmark" href="#top"><span className="mark"><i /><i /><i /></span><span>CONGLOMERATE BANK</span></a><span className="footer-tag">A private bank for the long view.</span><div className="footer-meta"><span>© 2024 Conglomerate Bank N.A.</span><a href="#top">Legal</a><a href="#top">Privacy</a><a href="#top">Accessibility</a></div></footer>
 
-      {portalOpen && <div className="modal-backdrop" role="presentation" onClick={() => setPortalOpen(false)}><div className="portal-modal" role="dialog" aria-modal="true" aria-labelledby="portal-title" onClick={(e) => e.stopPropagation()}><button className="modal-close" onClick={() => setPortalOpen(false)} aria-label="Close">×</button><span className="modal-overline">VERISHELF CLIENT PORTAL</span><h2 id="portal-title">Welcome back.</h2><p>Sign in to access your portfolio, insights and secure messages.</p><label>Email address<input type="email" placeholder="you@example.com" /></label><button className="button button-gold modal-submit">Continue <Arrow dark /></button><span className="modal-help">Need help signing in? <a href="mailto:support@verishelf.com">Contact support</a></span></div></div>}
+      {portalOpen && <div className="modal-backdrop" role="presentation" onClick={() => setPortalOpen(false)}><div className="portal-modal" role="dialog" aria-modal="true" aria-labelledby="portal-title" onClick={(e) => e.stopPropagation()}><button className="modal-close" onClick={() => setPortalOpen(false)} aria-label="Close">×</button><span className="modal-overline">CONGLOMERATE BANK CLIENT PORTAL</span><h2 id="portal-title">Welcome back.</h2><p>Sign in to access your portfolio, insights and secure messages.</p><label>Email address<input type="email" placeholder="you@example.com" /></label><button className="button button-gold modal-submit">Continue <Arrow dark /></button><span className="modal-help">Need help signing in? <a href="mailto:support@conglomeratebank.com">Contact support</a></span></div></div>}
     </main>
   )
 }

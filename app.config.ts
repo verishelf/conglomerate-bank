@@ -1,3 +1,3 @@
 export default {
-  logoUrl: "https://verishelf.com/favicon.svg",
+  logoUrl: "https://conglomeratebank.com/favicon.svg",
 }
