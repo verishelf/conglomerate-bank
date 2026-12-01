@@ -1,1 +1,1 @@
-{"routes":[{"path":"/","title":"Conglomerate Bank"}]}
+{"routes":[{"path":"/","title":"Conglomerate Bank"},{"path":"/dashboard","title":"Portfolio Dashboard"},{"path":"/accounts","title":"Multi-Currency Accounts"},{"path":"/insights","title":"Conglomerate Insights"},{"path":"/contact","title":"Begin a Conversation"}]}

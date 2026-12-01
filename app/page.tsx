@@ -28,12 +28,13 @@ export default function Home() {
         <nav className={menuOpen ? 'nav-links nav-open' : 'nav-links'} aria-label="Primary navigation">
           <a href="#approach" onClick={() => setMenuOpen(false)}>Our approach</a>
           <a href="#services" onClick={() => setMenuOpen(false)}>What we do</a>
-          <a href="#perspective" onClick={() => setMenuOpen(false)}>Perspective</a>
-          <a className="mobile-consult" href="#contact" onClick={() => setMenuOpen(false)}>Start a conversation <Arrow /></a>
+          <a href="/insights" onClick={() => setMenuOpen(false)}>Insights</a>
+          <a href="/dashboard" onClick={() => setMenuOpen(false)}>Client dashboard</a>
+          <a className="mobile-consult" href="/contact" onClick={() => setMenuOpen(false)}>Start a conversation <Arrow /></a>
         </nav>
         <div className="header-actions">
           <button className="portal-link" onClick={() => setPortalOpen(true)}>Client portal <span className="portal-dot" /></button>
-          <a className="header-cta" href="#contact">Start a conversation <Arrow /></a>
+          <a className="header-cta" href="/contact">Start a conversation <Arrow /></a>
           <button className="menu-toggle" aria-label="Toggle menu" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? '×' : '☰'}</button>
         </div>
       </header>

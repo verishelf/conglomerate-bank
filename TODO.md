@@ -1,11 +1,6 @@
-# Conglomerate Bank — Delivery TODO
 
-## Build the premium private-banking landing experience
-- Build Conglomerate Bank as a refined, responsive Next.js website for wealthy clients.
-- Use a deep green and antique gold palette with premium editorial typography, restrained motion, and an exclusive private-banking tone.
-- Include a premium hero communicating Conglomerate Bank’s private-banking positioning with a primary client consultation call to action.
-- Include services for wealth management, tailored lending, investment strategy, and family-office support.
-- Include an editorial trust and positioning section presenting the bank’s philosophy, discretion, and long-term client relationship approach.
-- Include a visually prominent sign-in action for existing clients.
-- Include responsive navigation with clear sections and a persistent consultation or contact action.
-- Ensure polished responsive layouts and interaction states for desktop, tablet, and mobile screens.
+## Extend the private client experience
+- Add an interactive wealth portfolio dashboard with selectable performance ranges, a portfolio value visibility toggle, allocation view, top holdings table, report action, and secure-session feedback.
+- Add a multi-currency account view with USD, EUR, GBP, and CHF accounts, currency selection, balances, indicative FX values, transfer action, and statement action.
+- Create additional Insights and Contact pages with responsive navigation back to the client experience.
+- Keep all new pages responsive, consistent with the existing deep green and antique gold system, and exportable through the current static Next.js build.
